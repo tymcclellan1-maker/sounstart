@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Musicians | SoundStart Band</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .hero-musicians {
+      background: linear-gradient(90deg, #e6f7ff 60%, #ffe6e6 100%);
+      padding: 36px 0 24px 0;
+      text-align: center;
+      margin-bottom: 0;
+    }
+    .hero-musicians h1 { font-size: 2.3rem; margin-bottom: 10px; }
+    .hero-musicians p { font-size: 1.1rem; margin-bottom: 18px; }
+    .nav-btns { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; margin: 18px 0; }
+    .nav-btns a {
+      display: inline-block;
+      background: #0645ad;
+      color: #fff;
+      padding: 10px 24px;
+      border-radius: 8px;
+      font-size: 1rem;
+      text-decoration: none;
+      box-shadow: 0 2px 8px rgba(0,0,0,.08);
+      transition: background .2s;
+    }
+    .nav-btns a:hover { background: #022e6b; }
+    .musicians-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 24px;
+      margin: 40px auto;
+      max-width: 1000px;
+      padding: 0 16px;
+    }
+    .musician-card {
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0 2px 12px rgba(0,0,0,.07);
+      padding: 24px 18px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .musician-card h3 { margin-bottom: 6px; }
+    .musician-card .instrument-tag { background: #eee; color: #333; border-radius: 6px; padding: 2px 10px; font-size: 0.95rem; margin-bottom: 8px; display: inline-block; }
+    .musician-card .contact-info { font-size: 0.98rem; margin-top: 8px; }
+    .musician-card .contact-info a { color: #0645ad; }
+    .footer { background: #222; color: #eee; text-align: center; padding: 18px 0; margin-top: 48px; border-radius: 0 0 10px 10px; }
+  </style>
+</head>
+<body>
+  <div class="hero-musicians">
+    <h1>Meet Our Musicians</h1>
+    <p>Connect with talented band members and reach out for collaboration or lessons!</p>
+    <div class="nav-btns">
+      <a href="index.html">Home</a>
+      <a href="instruments.html">Instruments</a>
+      <a href="tips.html">Tips & Guides</a>
+    </div>
+  </div>
+  <div class="musicians-grid">
+    <div class="musician-card">
+      <h3>Musician 1</h3>
+      <span class="instrument-tag">Trumpet</span>
+      <div class="contact-info">Email: <a href="mailto:musician1@example.com">musician1@example.com</a></div>
+    </div>
+    <div class="musician-card">
+      <h3>Musician 2</h3>
+      <span class="instrument-tag">Flute</span>
+      <div class="contact-info">Email: <a href="mailto:musician2@example.com">musician2@example.com</a></div>
+    </div>
+    <div class="musician-card">
+      <h3>Musician 3</h3>
+      <span class="instrument-tag">Trombone</span>
+      <div class="contact-info">Email: <a href="mailto:musician3@example.com">musician3@example.com</a></div>
+    </div>
+    <div class="musician-card">
+      <h3>Musician 4</h3>
+      <span class="instrument-tag">Clarinet</span>
+      <div class="contact-info">Email: <a href="mailto:musician4@example.com">musician4@example.com</a></div>
+    </div>
+    <div class="musician-card">
+      <h3>Musician 5</h3>
+      <span class="instrument-tag">Tuba</span>
+      <div class="contact-info">Email: <a href="mailto:musician5@example.com">musician5@example.com</a></div>
+    </div>
+    <div class="musician-card">
+      <h3>Musician 6</h3>
+      <span class="instrument-tag">Alto Saxophone</span>
+      <div class="contact-info">Email: <a href="mailto:musician6@example.com">musician6@example.com</a></div>
+    </div>
+    <div class="musician-card">
+      <h3>Musician 7</h3>
+      <span class="instrument-tag">French Horn</span>
+      <div class="contact-info">Email: <a href="mailto:musician7@example.com">musician7@example.com</a></div>
+    </div>
+    <div class="musician-card">
+      <h3>Musician 8</h3>
+      <span class="instrument-tag">Euphonium</span>
+      <div class="contact-info">Email: <a href="mailto:musician8@example.com">musician8@example.com</a></div>
+    </div>
+    <div class="musician-card">
+      <h3>Musician 9</h3>
+      <span class="instrument-tag">Trumpet</span>
+      <div class="contact-info">Email: <a href="mailto:musician9@example.com">musician9@example.com</a></div>
+    </div>
+    <div class="musician-card">
+      <h3>Musician 10</h3>
+      <span class="instrument-tag">Flute</span>
+      <div class="contact-info">Email: <a href="mailto:musician10@example.com">musician10@example.com</a></div>
+    </div>
+    <div class="musician-card">
+      <h3>Musician 11</h3>
+      <span class="instrument-tag">Trombone</span>
+      <div class="contact-info">Email: <a href="mailto:musician11@example.com">musician11@example.com</a></div>
+    </div>
+    <div class="musician-card">
+      <h3>Musician 12</h3>
+      <span class="instrument-tag">Clarinet</span>
+      <div class="contact-info">Email: <a href="mailto:musician12@example.com">musician12@example.com</a></div>
+    </div>
+  </div>
+  <div class="footer">
+    &copy; 2025 SoundStart Band. All rights reserved. | <a href="tips.html" style="color:#9ecbff;">Instrument Tips</a>
+  </div>
+</body>
+</html>

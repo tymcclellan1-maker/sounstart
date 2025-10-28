@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Instruments | SoundStart Band</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .hero-instruments {
+      background: linear-gradient(90deg, #ffe6e6 60%, #f9e7c4 100%);
+      padding: 36px 0 24px 0;
+      text-align: center;
+      margin-bottom: 0;
+    }
+    .hero-instruments h1 { font-size: 2.3rem; margin-bottom: 10px; }
+    .hero-instruments p { font-size: 1.1rem; margin-bottom: 18px; }
+    .nav-btns { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; margin: 18px 0; }
+    .nav-btns a {
+      display: inline-block;
+      background: #0645ad;
+      color: #fff;
+      padding: 10px 24px;
+      border-radius: 8px;
+      font-size: 1rem;
+      text-decoration: none;
+      box-shadow: 0 2px 8px rgba(0,0,0,.08);
+      transition: background .2s;
+    }
+    .nav-btns a:hover { background: #022e6b; }
+    .sidebar {
+      background: #f7f7f7;
+      border-radius: 10px;
+      padding: 18px 16px;
+      margin: 0 0 32px 0;
+      max-width: 220px;
+      float: left;
+    }
+    .sidebar h3 { margin-top: 0; }
+    .sidebar ul { list-style: none; padding: 0; }
+    .sidebar li { margin-bottom: 10px; }
+    .sidebar a { color: #0645ad; }
+    .featured-instrument {
+      background: #fffbe6;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(0,0,0,.06);
+      padding: 18px 24px;
+      margin: 0 0 32px 0;
+      text-align: center;
+    }
+    .featured-instrument h2 { margin-top: 0; }
+    .instrument-tags { margin: 8px 0 0 0; }
+    .tag { display: inline-block; background: #eee; color: #333; border-radius: 6px; padding: 2px 10px; font-size: 0.9rem; margin: 0 4px 4px 0; }
+    .footer { background: #222; color: #eee; text-align: center; padding: 18px 0; margin-top: 48px; border-radius: 0 0 10px 10px; }
+    @media (max-width: 700px) { .sidebar { float: none; max-width: 100%; margin-bottom: 24px; } }
+  </style>
+</head>
+<body style="background-color: bisque;">
+  <div class="hero-instruments">
+    <h1>Instrument Gallery</h1>
+    <p>Explore our band instruments, find contacts, and discover your next sound!</p>
+    <div class="nav-btns">
+      <a href="index.html">Home</a>
+      <a href="Musicians.html">Musicians</a>
+      <a href="tips.html">Tips & Guides</a>
+    </div>
+  </div>
+  <div class="sidebar">
+    <h3>Quick Links</h3>
+    <ul>
+      <li><a href="#trumpet">Trumpet</a></li>
+      <li><a href="#trombone">Trombone</a></li>
+      <li><a href="#tuba">Tuba</a></li>
+      <li><a href="#alto-saxophone">Alto Saxophone</a></li>
+      <li><a href="#clarinet">Clarinet</a></li>
+      <li><a href="#flute">Flute</a></li>
+      <li><a href="#french-horn">French Horn</a></li>
+      <li><a href="#euphonium">Euphonium</a></li>
+    </ul>
+    <h3>Featured Resource</h3>
+    <a href="tips.html">Instrument Care & Practice Tips</a>
+  </div>
+  <div class="featured-instrument">
+    <h2>Featured: Trumpet</h2>
+    <img src="https://cdn11.bigcommerce.com/s-6412e/images/stencil/1280x1280/products/2586/52562/P1050576__31538.1637362297.jpg?c=2" alt="Trumpet" style="max-width:120px; border-radius:8px; margin-bottom:10px;">
+    <div class="instrument-tags">
+      <span class="tag">Brass</span>
+      <span class="tag">High Range</span>
+      <span class="tag">Popular</span>
+    </div>
+    <p style="margin-top:10px;">The trumpet is a versatile brass instrument known for its bright sound and leading melodies in bands and orchestras.</p>
+  </div>
+  <div class="instruments-container" style="margin-left:240px;">
+    <div class="instrument trumpet" id="trumpet">
+      <h3>Trumpet</h3>
+      <img src="https://cdn11.bigcommerce.com/s-6412e/images/stencil/1280x1280/products/2586/52562/P1050576__31538.1637362297.jpg?c=2" alt="Trumpet">
+      <div class="instrument-tags">
+        <span class="tag">Brass</span>
+        <span class="tag">High Range</span>
+      </div>
+      <div class="contacts">
+        <h4>Contacts</h4>
+        <ul>
+          <li><span class="contact-name">Contact 1</span> — <a href="mailto:contact1@example.com">contact1@example.com</a></li>
+          <li><span class="contact-name">Contact 2</span> — <a href="mailto:contact2@example.com">contact2@example.com</a></li>
+          <li><span class="contact-name">Contact 3</span> — <a href="mailto:contact3@example.com">contact3@example.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="instrument" id="trombone">
+      <h3>Trombone</h3>
+      <img src="https://www.wessex-tubas.com/cdn/shop/files/brass-bb-small-bore-tenor-trombone-PB500-top.webp?v=1750147772&width=550" alt="Trombone">
+      <div class="instrument-tags">
+        <span class="tag">Brass</span>
+        <span class="tag">Slide</span>
+      </div>
+      <div class="contacts">
+        <h4>Contacts</h4>
+        <ul>
+          <li><span class="contact-name">Contact 1</span> — <a href="mailto:contact1@example.com">contact1@example.com</a></li>
+          <li><span class="contact-name">Contact 2</span> — <a href="mailto:contact2@example.com">contact2@example.com</a></li>
+          <li><span class="contact-name">Contact 3</span> — <a href="mailto:contact3@example.com">contact3@example.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="instrument" id="tuba">
+      <h3>Tuba</h3>
+      <img src="https://www.wessex-tubas.com/cdn/shop/files/er700gl-rotary-tenor-tuba-front-angle.webp?v=1740998774&width=2000" alt="Tuba">
+      <div class="instrument-tags">
+        <span class="tag">Brass</span>
+        <span class="tag">Low Range</span>
+      </div>
+      <div class="contacts">
+        <h4>Contacts</h4>
+        <ul>
+          <li><span class="contact-name">Contact 1</span> — <a href="mailto:contact1@example.com">contact1@example.com</a></li>
+          <li><span class="contact-name">Contact 2</span> — <a href="mailto:contact2@example.com">contact2@example.com</a></li>
+          <li><span class="contact-name">Contact 3</span> — <a href="mailto:contact3@example.com">contact3@example.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="instrument" id="alto-saxophone">
+      <h3>Alto Saxophone</h3>
+      <img src="https://www.palenmusic.com/cdn/shop/files/DSF8094.jpg?v=1745866002&width=2048" alt="Alto Saxophone">
+      <div class="instrument-tags">
+        <span class="tag">Woodwind</span>
+        <span class="tag">Reed</span>
+      </div>
+      <div class="contacts">
+        <h4>Contacts</h4>
+        <ul>
+          <li><span class="contact-name">Contact 1</span> — <a href="mailto:contact1@example.com">contact1@example.com</a></li>
+          <li><span class="contact-name">Contact 2</span> — <a href="mailto:contact2@example.com">contact2@example.com</a></li>
+          <li><span class="contact-name">Contact 3</span> — <a href="mailto:contact3@example.com">contact3@example.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="instrument clarinet" id="clarinet">
+      <h3>Clarinet</h3>
+      <img src="https://kesslerandsons.com/wp-content/uploads/solist-student-clarinet-nc-clarinet.jpg" alt="Clarinet">
+      <div class="instrument-tags">
+        <span class="tag">Woodwind</span>
+        <span class="tag">Reed</span>
+      </div>
+      <div class="contacts">
+        <h4>Contacts</h4>
+        <ul>
+          <li><span class="contact-name">Contact 1</span> — <a href="mailto:contact1@example.com">contact1@example.com</a></li>
+          <li><span class="contact-name">Contact 2</span> — <a href="mailto:contact2@example.com">contact2@example.com</a></li>
+          <li><span class="contact-name">Contact 3</span> — <a href="mailto:contact3@example.com">contact3@example.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="instrument flute" id="flute">
+      <h3>Flute</h3>
+      <img src="https://philharmonia-assets.s3.eu-west-1.amazonaws.com/uploads/2020/01/17171844/03_flute_flat.jpg" alt="Flute">
+      <div class="instrument-tags">
+        <span class="tag">Woodwind</span>
+        <span class="tag">No Reed</span>
+      </div>
+      <div class="contacts">
+        <h4>Contacts</h4>
+        <ul>
+          <li><span class="contact-name">Contact 1</span> — <a href="mailto:contact1@example.com">contact1@example.com</a></li>
+          <li><span class="contact-name">Contact 2</span> — <a href="mailto:contact2@example.com">contact2@example.com</a></li>
+          <li><span class="contact-name">Contact 3</span> — <a href="mailto:contact3@example.com">contact3@example.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="instrument" id="french-horn">
+      <h3>French Horn</h3>
+      <img src="https://www.wessex-tubas.com/cdn/shop/products/1_d

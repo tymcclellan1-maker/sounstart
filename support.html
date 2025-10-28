@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Support | SoundStart Band</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .support-container {
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+        .contact-form {
+            background: #fff;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .form-group {
+            margin-bottom: 20px;
+        }
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: bold;
+        }
+        .form-group input,
+        .form-group textarea,
+        .form-group select {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            font-size: 1rem;
+        }
+        .form-group textarea {
+            min-height: 150px;
+        }
+        .help-topics {
+            margin: 40px 0;
+            padding: 20px;
+            background: #f7f7f7;
+            border-radius: 10px;
+        }
+        .help-topics h2 {
+            margin-top: 0;
+        }
+        .faq-item {
+            margin: 20px 0;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 20px;
+        }
+        .faq-item h3 {
+            color: #0645ad;
+            margin-bottom: 10px;
+        }
+        .submit-button {
+            background: #0645ad;
+            color: white;
+            padding: 12px 24px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 1rem;
+            transition: background 0.2s;
+        }
+        .submit-button:hover {
+            background: #043584;
+        }
+    </style>
+</head>
+<body>
+    <div class="hero-instruments">
+        <h1>Support & Help Center</h1>
+        <p>Get help with your musical journey or contact our support team</p>
+        <div class="nav-btns">
+            <a href="index.html">Home</a>
+            <a href="instruments.html">Instruments</a>
+            <a href="Musicians.html">Musicians</a>
+            <a href="tips.html">Tips & Guides</a>
+        </div>
+    </div>
+
+    <div class="support-container">
+        <div class="help-topics">
+            <h2>Common Questions</h2>
+            <div class="faq-item">
+                <h3>How do I join the band?</h3>
+                <p>Contact our recruitment coordinator through the form below and specify your instrument and experience level.</p>
+            </div>
+            <div class="faq-item">
+                <h3>What skill level is required?</h3>
+                <p>We welcome musicians of all skill levels. Our experienced members are happy to help newcomers develop their skills.</p>
+            </div>
+            <div class="faq-item">
+                <h3>Do you provide instruments?</h3>
+                <p>While we have some instruments available for use, we recommend having your own instrument for regular practice and performances.</p>
+            </div>
+        </div>
+
+        <div class="contact-form">
+            <h2>Contact Support</h2>
+            <form id="supportForm">
+                <div class="form-group">
+                    <label for="name">Your Name</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="topic">Topic</label>
+                    <select id="topic" name="topic" required>
+                        <option value="">Select a topic...</option>
+                        <option value="join">Joining the Band</option>
+                        <option value="lessons">Music Lessons</option>
+                        <option value="instruments">Instrument Questions</option>
+                        <option value="performances">Performances</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="message">Your Message</label>
+                    <textarea id="message" name="message" required></textarea>
+                </div>
+                <button type="submit" class="submit-button">Send Message</button>
+            </form>
+        </div>
+    </div>
+    <script src="javascript.js"></script>
+</body>
+</html>
